@@ -1,0 +1,193 @@
+Pasted-Project-Brief-Full-Scale-ERP-System-UI-UX-Design-1-Project-Overview-Vision-You-are-tasked-with-d-1754589741774_1754589741775.txt
+Project Brief: Full-Scale ERP System UI/UX Design
+1. Project Overview & Vision
+You are tasked with designing a modern, intuitive, and comprehensive Enterprise Resource Planning (ERP) system from the ground up in Figma. The goal is to create a unified platform that integrates all core business processes, providing a seamless experience for various user roles. The final design should be clean, highly functional, data-driven, and scalable to accommodate businesses of varying sizes.
+
+Design Philosophy:
+
+Clarity First: Users should be able to understand information and complete tasks with minimal friction.
+
+Efficiency: Workflows must be streamlined to reduce clicks and save user time.
+
+Consistency: A cohesive design language must be applied across all modules.
+
+Data-Centric: The design must excel at displaying complex data, charts, and reports in an easily digestible format.
+
+2. Target Audience & User Personas
+Design for a diverse set of roles within a typical mid-to-large-sized company. Key personas include:
+
+C-Suite Executive (e.g., CEO, CFO): Needs high-level dashboards, key performance indicators (KPIs), and financial summaries for strategic decision-making.
+
+Finance Manager: Manages accounts, generates financial reports, handles invoicing, and oversees budgets.
+
+HR Coordinator: Manages employee lifecycle, payroll, recruitment, and performance reviews.
+
+Supply Chain Manager: Oversees inventory, procurement, order fulfillment, and warehouse operations.
+
+Sales Representative: Manages leads, customer accounts, and sales orders.
+
+Project Manager: Plans projects, allocates resources, and tracks progress.
+
+General Employee: Uses self-service portals for tasks like viewing payslips, requesting leave, and submitting expense reports.
+
+3. Core Design System & Global Elements
+Before starting on specific modules, establish a comprehensive design system. This is the foundation for the entire ERP.
+
+Typography: Define a clear typographic scale for headings (H1, H2, H3, H4), body text, labels, and captions.
+
+Color Palette:
+
+Primary Colors: For branding, primary actions, and navigation.
+
+Secondary Colors: For secondary actions and highlights.
+
+Semantic Colors: For success (green), warning (yellow/orange), error (red), and information (blue).
+
+Neutral Colors: A full grayscale palette for text, backgrounds, borders, and disabled states.
+
+Iconography: Select a consistent and clear icon set (e.g., Feather, Material Design Icons, or a custom set) for navigation, actions, and status indicators.
+
+Buttons & CTAs: Design states for all button types: primary, secondary, tertiary, text/link, and destructive. Include states for default, hover, focused, pressed, and disabled.
+
+Forms & Inputs:
+
+Text fields, text areas, dropdowns, checkboxes, radio buttons, toggles, date pickers, file uploaders.
+
+Design all states: default, active/focused, filled, error, and disabled. Include clear validation messages.
+
+Tables & Data Grids: This is critical. Design highly functional tables with features for:
+
+Sorting, filtering, and searching.
+
+Pagination.
+
+Bulk actions (e.g., select all, delete selected).
+
+Customizable columns (show/hide).
+
+Row hover and selected states.
+
+Modals & Popovers: Design modals for confirmations, forms, and detailed views. Design popovers for contextual information and menus.
+
+Navigation:
+
+Main Navigation: A persistent sidebar (left-hand navigation) that lists all the main modules. Include icons and text.
+
+Top Navigation/Header: Should contain global search, notifications, user profile/settings menu, and quick-add functionality.
+
+Breadcrumbs: To help users understand their location within the system's hierarchy.
+
+Charts & Graphs: Design a variety of data visualizations: bar charts, line charts, pie charts, donut charts, and progress bars. Ensure they are clean, legible, and have clear tooltips on hover.
+
+4. Module-Specific Design Requirements
+Design the following modules with their specified screens and user flows.
+
+Module 1: Finance & Accounting
+Objective: Provide a complete financial overview and manage all accounting operations.
+
+Key Screens:
+
+Finance Dashboard: Main KPIs (Revenue, Profit, Expenses), cash flow chart, P&L summary, account balances.
+
+Invoices: List view of all invoices (filterable by status: paid, pending, overdue).
+
+Create/Edit Invoice: A detailed form to create a new invoice with line items, taxes, and customer details.
+
+Invoice Detail View: View a single invoice, with options to send, download as PDF, record payment, or create a credit note.
+
+Expenses: List view of all expenses, with options to add new expenses and attach receipts.
+
+Chart of Accounts: A structured view of all financial accounts.
+
+Banking: View linked bank accounts, transactions, and perform reconciliations.
+
+Reports: A page to generate reports like P&L, Balance Sheet, and Cash Flow Statement.
+
+Module 2: Human Resources (HRM)
+Objective: Manage the entire employee lifecycle from recruitment to offboarding.
+
+Key Screens:
+
+HR Dashboard: Headcount, open positions, upcoming birthdays/anniversaries, pending leave requests.
+
+Employee Directory: A grid or list view of all employees with search and filter capabilities.
+
+Employee Profile: A detailed view of an employee's information (personal, job, documents, leave balance, performance history).
+
+Recruitment/ATS: Kanban board or list view of job openings and candidates in various stages (Applied, Screening, Interview, Offer).
+
+Leave Management: A calendar view of team leave, and a section for employees to request leave and for managers to approve/deny requests.
+
+Payroll: Section to run payroll, view payroll history, and generate payslips.
+
+Performance: Section for setting goals and conducting performance reviews.
+
+Employee Self-Service Portal: A simplified view for employees to see their payslips, request time off, and view company policies.
+
+Module 3: Supply Chain Management (SCM)
+Objective: Manage inventory, purchasing, and order fulfillment.
+
+Key Screens:
+
+SCM Dashboard: Inventory levels, pending purchase orders, sales orders to be fulfilled, supplier performance KPIs.
+
+Products/Items: A detailed list of all products/SKUs with current stock levels.
+
+Product Detail View: View product information, stock history, supplier details, and inventory across different warehouses.
+
+Purchase Orders (POs): List of all POs, with a flow to create, approve, and send a new PO to a vendor.
+
+Sales Orders (SOs): List of all SOs from customers, with a flow to confirm and fulfill the order.
+
+Warehouse Management: View of inventory within specific warehouses, including bin locations.
+
+Suppliers/Vendors: A directory of all suppliers with contact information and performance history.
+
+Module 4: Customer Relationship Management (CRM)
+Objective: Manage customer interactions, sales pipeline, and support.
+
+Key Screens:
+
+CRM Dashboard: Sales pipeline value, new leads, conversion rate, activities feed.
+
+Leads: List of all potential customers.
+
+Accounts/Contacts: Directory of all customer accounts and individual contacts.
+
+Account Detail View: A 360-degree view of the customer, including contact info, communication history, past orders, and support tickets.
+
+Opportunities/Deals: A Kanban board view of the sales pipeline (e.g., Prospecting, Qualification, Proposal, Negotiation, Closed-Won/Lost).
+
+Activities: A calendar or list view of all scheduled tasks, calls, and meetings.
+
+Module 5: Project Management
+Objective: Plan, execute, and monitor projects.
+
+Key Screens:
+
+Projects Dashboard: Overview of all projects, their status, budget vs. actuals, and resource allocation.
+
+Project Detail View: A comprehensive view of a single project, including:
+
+Tasks: List, board (Kanban), and Gantt chart views of all project tasks.
+
+Team: View assigned project members.
+
+Files: A repository for all project-related documents.
+
+Timesheets: Section for team members to log time against tasks.
+
+Budgeting: Track project expenses and budget.
+
+5. Deliverables
+The final Figma file should be meticulously organized and include:
+
+A dedicated "Design System" page containing all core components, styles, and variants.
+
+A separate page for each ERP module (e.g., "Finance," "HR," "CRM").
+
+Clearly named frames and layers for easy navigation and handoff to developers.
+
+Responsive designs showing how the interface adapts to at least three breakpoints: desktop (1440px), tablet (768px), and mobile (375px).
+
+Interactive prototypes for key user flows (e.g., creating an invoice, onboarding an employee, moving a sales deal through the pipeline) to demonstrate functionality and interactions.
